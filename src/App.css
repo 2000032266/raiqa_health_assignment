@@ -1,0 +1,221 @@
+/* Main app container */
+.container {
+  width: 500px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  background-color: rgb(245, 252, 255);
+}
+
+/* Main title */
+h1 {
+  text-align: center;
+  color: rgb(8, 8, 8);
+  margin-bottom: 30px;
+  padding: 15px;
+  background-color: white;
+  border: 2px solid darkslategray;
+  border-radius: 10px;
+}
+
+h2 {
+  color: rgb(11, 10, 10);
+  margin-bottom: 10px;
+  font-size: 20px;
+}
+
+/* Counter section */
+.counter-box {
+  background-color: whitesmoke;
+  padding: 25px;
+  border: 3px solid rgb(10, 10, 11);
+  border-radius: 10px;
+  margin-bottom: 30px;
+  text-align: center;
+  box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.number-display {
+  margin: 15px 0;
+  display: inline-block;
+}
+
+.number {
+  font-size: 40px;
+  font-weight: bold;
+  color: darkblue;
+}
+
+.buttons {
+  margin-bottom: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* Button styles */
+.plus-btn {
+  background-color: green;
+  color: white;
+  width: 50px;
+  height: 50px;
+  font-size: 22px;
+  font-weight: bold;
+  transition: background-color 0.3s;
+  border-radius: 50%;
+  border: 2px solid rgb(8, 8, 8);
+  cursor: pointer;
+  margin: 5px;
+}
+
+.plus-btn:hover {
+  background-color: rgb(22, 234, 22);
+}
+
+.minus-btn {
+  background-color: red;
+  color: white;
+  width: 50px;
+  height: 50px;
+  font-size: 22px;
+  font-weight: bold;
+  transition: background-color 0.3s;
+  border-radius: 50%;
+  border: 2px solid darkred;
+  cursor: pointer;
+  margin: 5px;
+}
+
+.minus-btn:hover {
+  background-color: rgb(237, 67, 67);
+}
+
+.add-btn {
+  background-color: dodgerblue;
+  color: white;
+  padding: 15px 30px;
+  font-size: 18px;
+  font-weight: bold;
+  transition: background-color 0.3s;
+  border-radius: 8px;
+  border: 2px solid blue;
+  text-transform: uppercase;
+  cursor: pointer;
+  margin: 5px;
+}
+
+.add-btn:hover {
+  background-color: blue;
+}
+
+.add-btn:disabled {
+  cursor: not-allowed;
+  background-color: lightgray;
+  border-color: gray;
+}
+
+/* List part*/
+.list-box {
+  background-color: lightcyan;
+  padding: 20px;
+  border: 2px solid rgb(17, 17, 17);
+  border-radius: 8px;
+}
+
+.controls {
+  margin-bottom: 15px;
+}
+
+.sort-btn {
+  background-color: purple;
+  color: white;
+  transition: background-color 0.3s;
+  border-radius: 8px;
+  border: 2px solid darkmagenta;
+  cursor: pointer;
+  padding: 8px 15px;
+  font-size: 14px;
+  margin: 5px;
+}
+
+.sort-btn:hover {
+  background-color: darkmagenta;
+}
+
+.clear-btn {
+  background-color: orange;
+  color: white;
+  transition: background-color 0.3s;
+  border-radius: 8px;
+  border: 2px solid darkorange;
+  cursor: pointer;
+  padding: 8px 15px;
+  font-size: 14px;
+  margin: 5px;
+}
+
+.clear-btn:hover {
+  background-color: darkorange;
+}
+
+.no-numbers {
+  text-align: center;
+  color: gray;
+  font-style: italic;
+  margin: 15px 0;
+}
+
+.numbers {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.item {
+  background-color: white;
+  padding: 15px;
+  border: 2px solid gray;
+  text-align: center;
+  font-weight: bold;
+  font-size: 18px;
+  margin-bottom: 8px;
+  transition: background-color 0.3s;
+  border-radius: 5px;
+  color: black;
+}
+
+.item:hover {
+  background-color: lightblue;
+}
+
+.item.smallest {
+  background-color: lightyellow;
+  color: darkorange;
+  border-color: orange;
+}
+
+.item.biggest {
+  background-color: lightgreen;
+  color: darkgreen;
+  border-color: green;
+}
+
+/* When only one number exists */
+.item.smallest.biggest {
+  background-color: lavender;
+  color: purple;
+  border-color: purple;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .container {
+    width: 90%;
+    padding: 10px;
+  }
+  
+  .number {
+    font-size: 30px;
+  }
+}
